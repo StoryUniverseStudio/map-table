@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "map-table",
+  "title": "Map table",
+  "description": "A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with two Windsor chairs, in the American style of about 1800.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/map-table",
+  "tags": [
+    "1800s",
+    "antique",
+    "chair",
+    "desk",
+    "map",
+    "office",
+    "surveyor",
+    "table",
+    "writing"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/brass": "1.0.2",
+      "StoryUniverseStudio/candlestick": "1.0.0",
+      "StoryUniverseStudio/forged-iron": "1.1.3",
+      "StoryUniverseStudio/inkwell": "1.0.0",
+      "StoryUniverseStudio/paint-worn": "1.0.0",
+      "StoryUniverseStudio/paper-rag": "1.0.0",
+      "StoryUniverseStudio/paper-sheet": "1.0.0",
+      "StoryUniverseStudio/quill": "1.0.0",
+      "StoryUniverseStudio/stoneware": "1.0.0",
+      "StoryUniverseStudio/survey-map": "1.0.0",
+      "StoryUniverseStudio/tallow": "1.0.0",
+      "StoryUniverseStudio/windsor-chair": "1.0.0",
+      "StoryUniverseStudio/wood-oak": "1.0.5",
+      "StoryUniverseStudio/wood-pine": "1.0.2",
+      "StoryUniverseStudio/wood-pine-aged": "1.0.1",
+      "StoryUniverseStudio/work-table": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/candlestick": "1.0.0",
+      "StoryUniverseStudio/inkwell": "1.0.0",
+      "StoryUniverseStudio/paper-rag": "1.0.0",
+      "StoryUniverseStudio/paper-sheet": "1.0.0",
+      "StoryUniverseStudio/quill": "1.0.0",
+      "StoryUniverseStudio/survey-map": "1.0.0",
+      "StoryUniverseStudio/windsor-chair": "1.0.0",
+      "StoryUniverseStudio/work-table": "1.0.0"
+    }
+  }
+}
