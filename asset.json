@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "map-table",
   "title": "Map table",
   "description": "A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with two Windsor chairs, in the American style of about 1800.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/map-table",
@@ -13,25 +13,25 @@
   "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/candlestick": "2.0.0",
-      "StoryUniverseStudio/inkwell": "2.0.0",
+      "StoryUniverseStudio/candlestick": "2.1.0",
+      "StoryUniverseStudio/inkwell": "2.1.0",
       "StoryUniverseStudio/paper-rag": "1.0.0",
       "StoryUniverseStudio/paper-sheet": "1.0.0",
       "StoryUniverseStudio/quill": "1.0.0",
       "StoryUniverseStudio/survey-map": "1.1.0",
-      "StoryUniverseStudio/windsor-chair": "2.0.0",
-      "StoryUniverseStudio/work-table": "2.0.0"
+      "StoryUniverseStudio/windsor-chair": "2.1.0",
+      "StoryUniverseStudio/work-table": "2.1.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.5.1",
-      "StoryUniverseStudio/candlestick": "2.0.0",
-      "StoryUniverseStudio/inkwell": "2.0.0",
+      "StoryUniverseStudio/asset-format": "1.6.1",
+      "StoryUniverseStudio/candlestick": "2.1.0",
+      "StoryUniverseStudio/inkwell": "2.1.0",
       "StoryUniverseStudio/paper-rag": "1.0.0",
       "StoryUniverseStudio/paper-sheet": "1.0.0",
       "StoryUniverseStudio/quill": "1.0.0",
       "StoryUniverseStudio/survey-map": "1.1.0",
-      "StoryUniverseStudio/windsor-chair": "2.0.0",
-      "StoryUniverseStudio/work-table": "2.0.0"
+      "StoryUniverseStudio/windsor-chair": "2.1.0",
+      "StoryUniverseStudio/work-table": "2.1.0"
     }
   },
   "recipes": ["Map table.json"],

@@ -2,6 +2,16 @@
   "recipe": 1,
   "name": "Map table",
   "size": 0.2,
+  "uses": {
+    "candlestick": "github:StoryUniverseStudio/candlestick",
+    "inkwell": "github:StoryUniverseStudio/inkwell",
+    "paper-rag": "github:StoryUniverseStudio/paper-rag",
+    "paper-sheet": "github:StoryUniverseStudio/paper-sheet",
+    "quill": "github:StoryUniverseStudio/quill",
+    "survey-map": "github:StoryUniverseStudio/survey-map",
+    "windsor-chair": "github:StoryUniverseStudio/windsor-chair",
+    "work-table": "github:StoryUniverseStudio/work-table"
+  },
   "parts": {"Paper sheet": "paper-sheet/Paper sheet", "Quill": "quill/Quill"},
   "materials": {
     "Survey map 1": "survey-map/Survey map",
