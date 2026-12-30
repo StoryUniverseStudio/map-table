@@ -7,12 +7,12 @@ A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with
 - **107 separate pieces:** move, hide or replace any of them
 - **The maps are invented,** but drawn as surveyors drew them then
 - **The drawer opens,** and the chairs, table and candle can be resized
-- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds, built when you need them
 - **CC0:** free for anything, with no credit needed
 
 ## Quick start
 
-Some parts come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
+The parts and materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
 
 ```
 git clone https://github.com/StoryUniverseStudio/asset-format
@@ -20,14 +20,7 @@ git clone https://github.com/StoryUniverseStudio/map-table
 python3 asset-format/asset_tool.py fetch map-table
 ```
 
-Then append the collection **Map table** from the file you need:
-
-| File | For | Faces |
-|---|---|---|
-| `Map table - Hero.blend` | Close-ups | 8,853,662 |
-| `Map table - Standard.blend` | Normal shots | 298,324 |
-| `Map table - Background.blend` | Filling a scene | 14,493 |
-| `Map table.blend` | Changing its size and shape | |
+Then link or append the **Map table** collection from `Map table.blend`. It has no scripts inside.
 
 Move or turn it with the empty called **Map table**. Made and tested in Blender 5.3. Older versions haven't been tested.
 
@@ -67,11 +60,24 @@ The designs are original, and the sizes are estimates.
 
 ## Rebuilding it
 
-`python3 asset-format/asset_tool.py fetch map-table --build` gets everything needed, using [Asset format](https://github.com/StoryUniverseStudio/asset-format). Then, from this folder, run:
+You only need this if you change the design. It's described in one file, `Map table.json`, which lists the settings, the parts and where each piece goes. There are no scripts here. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender files from it:
 
 ```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
+python3 asset-format/asset_tool.py fetch map-table --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "map-table/Map table.json" --make adjustable
 ```
+
+## Ready-made versions
+
+These are plain meshes that can't be adjusted, for finished scenes. They aren't stored here. Build one with `--make`, such as `--make "Map table:Standard"`, or leave out `--make` to build everything.
+
+| Level | For | Faces |
+|---|---|---|
+| Hero | Close-ups | 8,853,662 |
+| Standard | Normal shots | 298,324 |
+| Background | Filling a scene | 14,493 |
+
+How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.5.1/RECIPES.md).
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -95,7 +101,7 @@ See [ambientCG's licence page](https://docs.ambientcg.com/license/) for their te
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
 
-- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What the AI did:** wrote the recipe, the parts and the program that builds it, rendered the previews and wrote this readme.
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 - **What isn't from this process:** the texture images, which are ambientCG's work, as credited above.
 
@@ -105,4 +111,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.0:** now built from a recipe, `Map table.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The old files and scripts are in version 1.0.0. It has the new chairs, with cleaner feet, and the new inkwell, whose ink has its material back
 - **1.0.0:** first version
