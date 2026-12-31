@@ -111,6 +111,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.3:** uses the newest Windsor chair. It looks and works the same as before
 - **2.1.2:** its file list follows a change to the history of Survey map. It looks and works the same as before
 - **2.1.1:** its file list names the newest version of every part, and its recipe passes the new check on moving parts. It looks and works the same as before
 - **2.1.0:** the recipe says where each part comes from. Ready-made versions built from it record how far each moving part can go. It looks and works the same as before
