@@ -4,7 +4,7 @@
   "name": "map-table",
   "title": "Map table",
   "description": "A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with two Windsor chairs, in the American style of about 1800.",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/map-table",
@@ -23,7 +23,7 @@
       "StoryUniverseStudio/work-table": "2.2.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.12.0",
+      "StoryUniverseStudio/asset-format": "1.14.1",
       "StoryUniverseStudio/candlestick": "2.1.1",
       "StoryUniverseStudio/inkwell": "2.1.1",
       "StoryUniverseStudio/paper-rag": "1.0.1",
